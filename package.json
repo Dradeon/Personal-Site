@@ -1,5 +1,5 @@
 {
-  "name": "cosmic-chaos",
+  "name": "portfolio-site",
   "type": "module",
   "version": "1.0.0",
   "scripts": {
@@ -10,6 +10,6 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^5.1.5"
+    "astro": "^7.5.3"
   }
 }
